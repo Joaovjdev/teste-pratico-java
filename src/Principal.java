@@ -27,9 +27,9 @@ public class Principal {
 
         funcionarios.removeIf(f -> f.getNome().equalsIgnoreCase("João"));
 
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy"); // Passar na lista para formatar a data de nascimento
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy");
         
-        NumberFormat numberFormat = NumberFormat.getInstance(new Locale("pt", "BR")); // Passar na lista para formatar o salário
+        NumberFormat numberFormat = NumberFormat.getInstance(new Locale("pt", "BR"));
 
         
         for (Funcionario funcionario : funcionarios) {
